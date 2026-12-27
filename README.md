@@ -11,7 +11,7 @@ Ejemplo de aplicación de escritorio con WPF y el patrón MVVM que hice en novie
 
 ## Cómo abrirlo
 
-Necesita Windows y Visual Studio con la carga de trabajo de escritorio de .NET. Abre `ProyectoWPF.sln` y ejecútalo; usa .NET Framework 4.7.2. No lo he compilado desde el entorno en el que escribí este README, así que no puedo garantizar que compile sin tocar nada con tu versión de Visual Studio.
+Necesita Windows y Visual Studio con la carga de trabajo de escritorio de .NET. Abre `ProyectoWPF.sln` y ejecútalo; usa .NET Framework 4.7.2. GitHub Actions lo compila en cada cambio.
 
 ---
 
@@ -28,4 +28,4 @@ A desktop application example using WPF and the MVVM pattern that I made in Nove
 
 ## Opening it
 
-It needs Windows and Visual Studio with the .NET desktop workload. Open `ProyectoWPF.sln` and run it; it targets .NET Framework 4.7.2. I could not compile it in the environment where I wrote this README, so I can't guarantee it builds untouched with your version of Visual Studio.
+It needs Windows and Visual Studio with the .NET desktop workload. Open `ProyectoWPF.sln` and run it; it targets .NET Framework 4.7.2. GitHub Actions builds it on every change.
